@@ -1,8 +1,7 @@
 - 👋 Hi, I’m @Perurisrikar
 - 👀 I’m interested in coding
-- 🌱 I’m currently learning 8th class
-- 💞️ I’m looking to collaborate on ???
-- 📫 How to reach me by 
+- 🌱 I’m currently Btech 1st year at vgnt
+- 📫 Reach me by email srikarperuri@gmail.com 
 
 <!---
 Perurisrikar/Perurisrikar is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
